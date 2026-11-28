@@ -6,8 +6,8 @@ import SiteFooter, { projectUrl } from '../components/SiteFooter.jsx'
 // Replace null values with the creators' public profile URLs when available.
 const creators = [
   { name: 'Aditya Pall', initials: 'AP', links: { linkedin: 'https://www.linkedin.com/in/adityapall/', github: 'https://github.com/adityapall1', portfolio: 'https://adityapall.me' } },
-  { name: 'Fayzaan Virk', initials: 'FV', placeholder: true, links: { linkedin: null, github: null, portfolio: null } },
-  { name: 'Ameen Almousa', initials: 'AA', placeholder: true, links: { linkedin: null, github: null, portfolio: null } },
+  { name: 'Fayzaan Virk', initials: 'FV', links: { linkedin: null, github: null, portfolio: null } },
+  { name: 'Ameen Almousa', initials: 'AA', links: { linkedin: null, github: null, portfolio: null } },
 ]
 const channels = [['linkedin', 'LinkedIn', Linkedin], ['github', 'GitHub', Github], ['portfolio', 'Portfolio', Globe]]
 const pages = {
