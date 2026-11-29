@@ -6,11 +6,33 @@ So far, around 90% of our development has been done with AI.
     - The rest of the coding, excluding this file, have been done by AI
 
 Member contributions:
-    Aditya: (4 hours)
+    Aditya: (6 hours)
         - Downloaded libraries and dependencies, set up GitHub pages and deployed 
         a very minimal, barebones version of the final website. No map API's yet,
         added placeholders for all the features yet to be added.
         - Using AI to make the frontend and integrate all the different features
+        - Directed Codex and Claude code (AI) to build most of the frontend, then tested it
+        on the deployed site and had it redo anything that was broken or didn't
+        match our Figma design.
+        - Browse page: replaced the old circle pins with real building outlines
+        from OpenStreetMap, added price labels and building highlights, and
+        connected the map to the listings so clicking a building shows its leases.
+        Generated a smaller campus map file because the original was too bloated.
+        - Filters that update the map and list together and are saved in the URL,
+        listing cards with loading placeholders, a listing detail view with a
+        photo viewer and walk times, and save buttons.
+        - Sublease posting and editing forms with photo uploads and pinning the
+        location on a map, plus profile editing and managing your own listings.
+        - Landing page with scroll and parallax effects, a FAQ, and a campus map
+        preview. Creator profiles with social links, footer info pages (about,
+        contact, privacy, terms), a custom 404 page, and light/dark themes.
+        - Shared UI pieces: buttons, cards, toast notifications, a red
+        Badger-themed color scheme, and layouts that work on mobile.
+        - Demo listings that teammates can add and remove in their own browser
+        for testing.
+        - GitHub Pages and GitHub Actions: kept the automatic deploy on every push
+        working, fixed the map breaking on the deployed site, and added the
+        Supabase keys to GitHub so the live site can reach the database.
 
     Ameen: (2 hours)
         - Used the OpenStreetMap dataset to create pins that can be clicked to
