@@ -44,6 +44,9 @@ Member contributions:
         from where they left off.
         - Helped work on the frontend with Aditya to make sure everything 
         looked clean, mainly contributing to the home landing page.
+        - Code is about 90% AI, and I helped contribute by making sure the
+        code works properlly and giving the AI the ideas of what needs to
+        be completed
 
 
     Fayzaan: (4 hours)
