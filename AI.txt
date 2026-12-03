@@ -34,11 +34,17 @@ Member contributions:
         working, fixed the map breaking on the deployed site, and added the
         Supabase keys to GitHub so the live site can reach the database.
 
-    Ameen: (2 hours)
+    Ameen: (6 hours)
         - Used the OpenStreetMap dataset to create pins that can be clicked to
         display price range as well as available leases. As of now they do not
         use real data. Had to fix how the pins were displayed, as they were being
         placed at the wrong locations.
+        - Implemented local storage so that the user remains logged in even when
+        they close the tab. This makes it much easier for a user to continue
+        from where they left off.
+        - Helped work on the frontend with Aditya to make sure everything 
+        looked clean, mainly contributing to the home landing page.
+
 
     Fayzaan: (4 hours)
         - I created the profile screen so the user could view their personal info, 
